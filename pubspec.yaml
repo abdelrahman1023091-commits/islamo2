@@ -1,0 +1,66 @@
+name: daleel_elmouslim
+description: دليل المسلم - تطبيق إسلامي شامل محدث
+publish_to: 'none'
+version: 3.0.0+4
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  audio_service: ^0.18.15
+  audioplayers: ^6.5.1
+  cached_network_image: ^3.3.1
+  cupertino_icons: ^1.0.6
+  flutter:
+    sdk: flutter
+  flutter_compass: ^0.8.1
+  flutter_islamic_icons: ^1.0.2
+  flutter_local_notifications: ^19.5.0
+  flutter_svg: ^2.0.9
+  geocoding: ^4.0.0
+  geolocator: ^14.0.2
+  google_fonts: ^6.1.0
+  google_nav_bar: ^5.0.7
+  hijri: ^3.0.0
+  http: ^1.1.2
+  intl: ^0.20.2
+  just_audio: ^0.10.5
+  just_audio_background: ^0.0.1-beta.13
+  lottie: ^3.0.0
+  package_info_plus: ^8.3.1
+  path_provider: ^2.1.1
+  permission_handler: ^12.0.1
+  quran: ^1.4.1
+  rxdart: ^0.28.0
+  sensors_plus: ^7.0.0
+  share_plus: ^12.0.1
+  shared_preferences: ^2.2.2
+  shimmer: ^3.0.0
+  timezone: ^0.10.1
+  url_launcher: ^6.2.2
+  vibration: ^3.1.4
+  water_drop_nav_bar: ^2.2.2
+  workmanager: ^0.9.0+3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # Assets - FIXED: Removed non-existent directories
+  assets:
+    - assets/
+    - assets/audio/
+    # - assets/azan/  # COMMENTED OUT - Create this directory if you need azan sounds
+    - images/
+    - images/icons/
+  # Fonts - Uncomment and configure if you have Arabic fonts
+  # fonts:
+  #   - family: Amiri
+  #     fonts:
+  #       - asset: assets/fonts/Amiri-Regular.ttf
+  #       - asset: assets/fonts/Amiri-Bold.ttf
+  #         weight: 700
